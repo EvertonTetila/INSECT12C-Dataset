@@ -12,6 +12,10 @@ We used a Samsung Galaxy S7 smartphone equipped with a 12.2 megapixel SM-G930F r
 
 Images were captured on site, using a camera 50 cm away from the target of interest and at a 90° angle with the ground. The targets, in this case, correspond to defoliating insects that can cause economic damage in soybean fields. Then, we annotated each image using Labellmg https://github.com/tzutalin/labelImg with the support of an entomologist, thus building a reference collection for training and testing the system, called INSECT12C-Dataset. INSECT12C-Dataset is composed of 2,758 annotated insects from 12 species and can serve as a baseline for real-time detection of insect pests by species in soybeans.
 
+# Dataset download 
+
+Link: http://evertontetila.ws.ufgd.edu.br/Datasets/INSECT12C-Dataset.zip
+
 # Acknowledgements
 
 This dataset was created by the authors and should be cited as follows:
