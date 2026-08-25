@@ -14,7 +14,7 @@ Images were captured on site, using a camera 50 cm away from the target of inter
 
 # Dataset download 
 
-Link: http://evertontetila.ws.ufgd.edu.br/Datasets/INSECT12C-Dataset.zip
+Link: https://evertontetila.ws.ufgd.edu.br/Datasets/INSECT12C-Dataset.zip
 
 # Acknowledgements
 
